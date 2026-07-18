@@ -1,279 +1,92 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Profile</title>
 
-<title>ประวัติส่วนตัว | Portfolio</title>
+    <link rel="stylesheet" href="profile.css">
 
-<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Kanit',sans-serif;
-}
-
-body{
-    min-height:100vh;
-    background:linear-gradient(-45deg,#dff6ff,#b8e8ff,#7fd6ff,#3fa9f5,#0d6efd);
-    background-size:400% 400%;
-    animation:bg 12s ease infinite;
-    color:white;
-}
-
-@keyframes bg{
-    0%{background-position:0% 50%;}
-    50%{background-position:100% 50%;}
-    100%{background-position:0% 50%;}
-}
-
-header{
-    position:fixed;
-    top:0;
-    left:0;
-    width:100%;
-    padding:18px 8%;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    background:rgba(255,255,255,.08);
-    backdrop-filter:blur(12px);
-    z-index:1000;
-}
-
-.logo{
-    font-size:28px;
-    font-weight:700;
-}
-
-nav a{
-    color:white;
-    text-decoration:none;
-    margin-left:20px;
-    transition:.3s;
-}
-
-nav a:hover{
-    color:#ffe082;
-}
-
-.container{
-    width:90%;
-    max-width:1100px;
-    margin:120px auto 50px;
-}
-
-.title{
-    text-align:center;
-    margin-bottom:40px;
-}
-
-.title h1{
-    font-size:42px;
-}
-
-.title p{
-    opacity:.9;
-}
-
-.card{
-    background:rgba(255,255,255,.15);
-    backdrop-filter:blur(15px);
-    border-radius:25px;
-    padding:40px;
-    box-shadow:0 15px 35px rgba(0,0,0,.2);
-
-    display:grid;
-    grid-template-columns:280px 1fr;
-    gap:40px;
-}
-
-.profile{
-    text-align:center;
-}
-
-.profile img{
-    width:220px;
-    height:220px;
-    object-fit:cover;
-    border-radius:50%;
-    border:6px solid white;
-    box-shadow:0 10px 30px rgba(0,0,0,.3);
-}
-
-.profile h2{
-    margin-top:20px;
-    font-size:28px;
-}
-
-.profile p{
-    opacity:.9;
-}
-
-.info h2{
-    margin-bottom:20px;
-}
-
-.info-table{
-    display:grid;
-    grid-template-columns:180px 1fr;
-    row-gap:18px;
-}
-
-.label{
-    font-weight:600;
-}
-
-.about{
-    margin-top:35px;
-    line-height:1.9;
-}
-
-.button{
-    margin-top:35px;
-    display:inline-block;
-    background:white;
-    color:#0d6efd;
-    text-decoration:none;
-    padding:14px 30px;
-    border-radius:30px;
-    font-weight:600;
-    transition:.3s;
-}
-
-.button:hover{
-    background:#0d6efd;
-    color:white;
-}
-
-footer{
-    text-align:center;
-    padding:20px;
-    margin-top:40px;
-    background:rgba(255,255,255,.08);
-}
-
-@media(max-width:850px){
-
-.card{
-    grid-template-columns:1fr;
-    text-align:center;
-}
-
-.info-table{
-    grid-template-columns:1fr;
-}
-
-}
-
-</style>
-
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
 <header>
 
-<div class="logo">MY PORTFOLIO</div>
+<div class="logo">
+PORTFOLIO
+</div>
 
 <nav>
+
 <a href="index.html">หน้าแรก</a>
-<a href="profile.html">ประวัติส่วนตัว</a>
-<a href="education.html">การศึกษา</a>
-<a href="activities.html">กิจกรรม</a>
-<a href="contact.html">ติดต่อ</a>
+<a href="profile.html" class="active">ประวัติส่วนตัว</a>
+<a href="#">ประวัติการศึกษา</a>
+<a href="#">กิจกรรม</a>
+<a href="#">ติดต่อ</a>
+
 </nav>
 
 </header>
 
-<div class="container">
 
-<div class="title">
+<section class="profile">
+
+<div class="left">
+
+<div class="profile-image">
+
+<img src="profile.jpg" alt="Profile">
+
+</div>
+
+</div>
+
+
+<div class="right">
 
 <h1>ประวัติส่วนตัว</h1>
 
-<p>Personal Profile</p>
-
-</div>
-
 <div class="card">
 
-<div class="profile">
+<p><strong>ชื่อ - นามสกุล :</strong> นาย.......................</p>
 
-<img src="images/profile.jpg" alt="Profile">
+<p><strong>ชื่อเล่น :</strong> .......................</p>
 
-<h2>ชื่อ - นามสกุล</h2>
+<p><strong>วันเกิด :</strong> xx เดือน xxxx พ.ศ. xxxx</p>
 
-<p>นักเรียนชั้นมัธยมศึกษาปีที่ 6</p>
+<p><strong>อายุ :</strong> 18 ปี</p>
 
-</div>
+<p><strong>สัญชาติ :</strong> ไทย</p>
 
-<div class="info">
+<p><strong>เชื้อชาติ :</strong> ไทย</p>
 
-<h2>ข้อมูลส่วนตัว</h2>
+<p><strong>ศาสนา :</strong> พุทธ</p>
 
-<div class="info-table">
+<p><strong>กรุ๊ปเลือด :</strong> O</p>
 
-<div class="label">ชื่อ-สกุล</div>
-<div>ชื่อ นามสกุล</div>
+<p><strong>งานอดิเรก :</strong> อ่านหนังสือ ฟังเพลง เขียนโปรแกรม</p>
 
-<div class="label">ชื่อเล่น</div>
-<div>........</div>
+<p><strong>ความสามารถพิเศษ :</strong> HTML CSS JavaScript</p>
 
-<div class="label">วันเกิด</div>
-<div>........</div>
-
-<div class="label">อายุ</div>
-<div>18 ปี</div>
-
-<div class="label">สัญชาติ</div>
-<div>ไทย</div>
-
-<div class="label">ศาสนา</div>
-<div>พุทธ</div>
-
-<div class="label">โรงเรียน</div>
-<div>.......................................</div>
-
-<div class="label">แผนการเรียน</div>
-<div>.......................................</div>
-
-</div>
-
-<div class="about">
-
-<h2>เกี่ยวกับฉัน</h2>
-
-<p>
-
-ฉันเป็นนักเรียนที่มีความสนใจในการเรียนรู้สิ่งใหม่ ๆ
-ชอบการทำงานร่วมกับผู้อื่น มีความรับผิดชอบ และมุ่งมั่นในการพัฒนาตนเอง
-เว็บไซต์ Portfolio นี้จัดทำขึ้นเพื่อรวบรวมข้อมูลส่วนตัว
-ประวัติการศึกษา และผลงานต่าง ๆ เพื่อใช้ประกอบการสมัครเข้าศึกษาต่อในระดับมหาวิทยาลัย
-
+<p><strong>เป้าหมาย :</strong>
+ศึกษาต่อในระดับมหาวิทยาลัย
+เพื่อพัฒนาความรู้ด้านเทคโนโลยีและวิศวกรรมซอฟต์แวร์
 </p>
 
-<a href="education.html" class="button">
-ถัดไป : ประวัติการศึกษา →
-</a>
-
 </div>
 
 </div>
 
-</div>
-
-</div>
+</section>
 
 <footer>
 
-© 2026 My Portfolio
+© 2026 Portfolio Website
 
 </footer>
 
 </body>
 </html>
+
